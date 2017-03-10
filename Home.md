@@ -8,5 +8,5 @@ The power lies in test xml file where you can configure your test cases. You can
 
 The baseuri at header is set to be as google.com. The test named "UsingMasterBaseUri" does not have element named "baseuri" on it and therefore will use value defined at header.
 
-The test named "csharp" overrides the "baseuri" value.
+The test named "csharp" overrides the "baseuri" value. Any of the available properties can go into header and can be overridden by individual tests.
 
