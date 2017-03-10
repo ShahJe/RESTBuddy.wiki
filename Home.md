@@ -2,6 +2,6 @@ RESTBuddy is simple desktop application built in C# to let you run lists of test
 
 ![App Screenshot](https://github.com/ShahJe/RESTBuddy/blob/master/RESTBuddy.png?raw=true)
 
-The power lies in test xml file where you can configure your test cases.
+The power lies in test xml file where you can configure your test cases. You can define common attributes at the top that are shared by all tests. Individual tests can override the values defined at header.
 
 ![Test File Sample](https://github.com/ShahJe/RESTBuddy/blob/master/RESTBuddyTest.png?raw=true)
